@@ -1,0 +1,32 @@
+[
+  {
+    "delay_bucket": "0-10s",
+    "order_cnt": 15182,
+    "net_amt": 1174324.22
+  },
+  {
+    "delay_bucket": "10-60s",
+    "order_cnt": 6711,
+    "net_amt": 557534.87
+  },
+  {
+    "delay_bucket": "1-5min",
+    "order_cnt": 1222,
+    "net_amt": 93992.29
+  },
+  {
+    "delay_bucket": "5-30min",
+    "order_cnt": 519,
+    "net_amt": 43449.77
+  },
+  {
+    "delay_bucket": "30min-2h",
+    "order_cnt": 196,
+    "net_amt": 15665.04
+  },
+  {
+    "delay_bucket": "2h+",
+    "order_cnt": 257,
+    "net_amt": 17520.96
+  }
+]

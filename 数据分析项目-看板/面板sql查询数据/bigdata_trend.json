@@ -1,0 +1,191 @@
+[
+  {
+    "day_no": 1,
+    "order_date": "2020/2/1",
+    "order_cnt": 176,
+    "net_amt": 9159.00,
+    "order_amt": 16673.00
+  },
+  {
+    "day_no": 2,
+    "order_date": "2020/2/2",
+    "order_cnt": 222,
+    "net_amt": 11490.00,
+    "order_amt": 23919.00
+  },
+  {
+    "day_no": 3,
+    "order_date": "2020/2/3",
+    "order_cnt": 267,
+    "net_amt": 14242.00,
+    "order_amt": 22357.00
+  },
+  {
+    "day_no": 4,
+    "order_date": "2020/2/4",
+    "order_cnt": 469,
+    "net_amt": 26110.91,
+    "order_amt": 40841.89
+  },
+  {
+    "day_no": 5,
+    "order_date": "2020/2/5",
+    "order_cnt": 369,
+    "net_amt": 18991.00,
+    "order_amt": 33205.00
+  },
+  {
+    "day_no": 6,
+    "order_date": "2020/2/6",
+    "order_cnt": 144,
+    "net_amt": 8039.00,
+    "order_amt": 14170.00
+  },
+  {
+    "day_no": 7,
+    "order_date": "2020/2/7",
+    "order_cnt": 177,
+    "net_amt": 8999.00,
+    "order_amt": 14585.00
+  },
+  {
+    "day_no": 9,
+    "order_date": "2020/2/9",
+    "order_cnt": 404,
+    "net_amt": 28377.00,
+    "order_amt": 38632.00
+  },
+  {
+    "day_no": 10,
+    "order_date": "2020/2/10",
+    "order_cnt": 27,
+    "net_amt": 3936.00,
+    "order_amt": 4369.00
+  },
+  {
+    "day_no": 11,
+    "order_date": "2020/2/11",
+    "order_cnt": 15,
+    "net_amt": 364.00,
+    "order_amt": 386.00
+  },
+  {
+    "day_no": 12,
+    "order_date": "2020/2/12",
+    "order_cnt": 1,
+    "net_amt": 22.00,
+    "order_amt": 22.00
+  },
+  {
+    "day_no": 13,
+    "order_date": "2020/2/13",
+    "order_cnt": 5,
+    "net_amt": 110.00,
+    "order_amt": 110.00
+  },
+  {
+    "day_no": 14,
+    "order_date": "2020/2/14",
+    "order_cnt": 7,
+    "net_amt": 383.00,
+    "order_amt": 383.00
+  },
+  {
+    "day_no": 15,
+    "order_date": "2020/2/15",
+    "order_cnt": 5,
+    "net_amt": 103.00,
+    "order_amt": 103.00
+  },
+  {
+    "day_no": 17,
+    "order_date": "2020/2/17",
+    "order_cnt": 390,
+    "net_amt": 26388.07,
+    "order_amt": 32742.70
+  },
+  {
+    "day_no": 18,
+    "order_date": "2020/2/18",
+    "order_cnt": 1015,
+    "net_amt": 79518.91,
+    "order_amt": 95230.53
+  },
+  {
+    "day_no": 19,
+    "order_date": "2020/2/19",
+    "order_cnt": 1025,
+    "net_amt": 69261.70,
+    "order_amt": 88423.20
+  },
+  {
+    "day_no": 20,
+    "order_date": "2020/2/20",
+    "order_cnt": 1345,
+    "net_amt": 116598.40,
+    "order_amt": 141271.80
+  },
+  {
+    "day_no": 21,
+    "order_date": "2020/2/21",
+    "order_cnt": 2068,
+    "net_amt": 176373.34,
+    "order_amt": 214044.10
+  },
+  {
+    "day_no": 22,
+    "order_date": "2020/2/22",
+    "order_cnt": 2027,
+    "net_amt": 155273.09,
+    "order_amt": 195092.40
+  },
+  {
+    "day_no": 23,
+    "order_date": "2020/2/23",
+    "order_cnt": 2200,
+    "net_amt": 179016.10,
+    "order_amt": 214512.50
+  },
+  {
+    "day_no": 24,
+    "order_date": "2020/2/24",
+    "order_cnt": 1998,
+    "net_amt": 356146.13,
+    "order_amt": 398538.00
+  },
+  {
+    "day_no": 25,
+    "order_date": "2020/2/25",
+    "order_cnt": 3416,
+    "net_amt": 267746.40,
+    "order_amt": 338586.40
+  },
+  {
+    "day_no": 26,
+    "order_date": "2020/2/26",
+    "order_cnt": 2849,
+    "net_amt": 241597.70,
+    "order_amt": 302604.60
+  },
+  {
+    "day_no": 27,
+    "order_date": "2020/2/27",
+    "order_cnt": 2586,
+    "net_amt": 219907.50,
+    "order_amt": 265539.75
+  },
+  {
+    "day_no": 28,
+    "order_date": "2020/2/28",
+    "order_cnt": 2691,
+    "net_amt": 217162.54,
+    "order_amt": 271343.74
+  },
+  {
+    "day_no": 29,
+    "order_date": "2020/2/29",
+    "order_cnt": 2112,
+    "net_amt": 188108.90,
+    "order_amt": 228075.00
+  }
+]

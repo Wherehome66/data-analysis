@@ -1,0 +1,37 @@
+[
+  {
+    "region": "华东",
+    "order_cnt": 10853,
+    "net_amt": 1058983.73
+  },
+  {
+    "region": "华北",
+    "order_cnt": 4970,
+    "net_amt": 441482.13
+  },
+  {
+    "region": "西南",
+    "order_cnt": 4181,
+    "net_amt": 324415.95
+  },
+  {
+    "region": "华南",
+    "order_cnt": 3077,
+    "net_amt": 224645.66
+  },
+  {
+    "region": "华中",
+    "order_cnt": 2140,
+    "net_amt": 155362.27
+  },
+  {
+    "region": "东北",
+    "order_cnt": 1967,
+    "net_amt": 146525.44
+  },
+  {
+    "region": "西北",
+    "order_cnt": 822,
+    "net_amt": 72009.51
+  }
+]
